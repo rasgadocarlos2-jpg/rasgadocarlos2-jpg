@@ -43,7 +43,7 @@ Hardware     · Arduino (projectos académicos)
 
 - Terminar licenciatura em Engenharia Informática (ISLA Porto)
 - Chegar a 5 MCP servers para o mercado angolano (próximos: kibabo, unitelmoney)
-- Posição backend na Farfetch ou Revolut em Portugal
+- Posição backend em Portugal ou Exterior
 
 ### 📫 Vamos falar
 
