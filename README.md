@@ -32,7 +32,7 @@ Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Três MCP serve
 | Servidor | O que é | Stack |
 |---|---|---|
 | **[bna-mcp](https://github.com/rasgadocarlos2-jpg/bna-mcp)** | MCP server para o Banco Nacional de Angola. Taxas de câmbio oficiais, spread kinguila/oficial, cotações históricas. 14 testes unitários | Python · FastMCP · httpx |
-| **[angomart-mcp](https://github.com/rasgadocarlos2-jpg/angomart-mcp)** | MCP server para a maior cadeia de supermercados de Angola. 17 tools, 415 produtos indexados, planeador mensal, budget tracker | Python · SQLite · Playwright |
+| **[angomart-mcp](https://github.com/rasgadocarlos2-jpg/angomart-mcp)** | MCP server para uma cadeia de supermercados angolana. 17 tools, 415 produtos indexados, planeador mensal, budget tracker | Python · SQLite · Playwright |
 | **[tupuca-mcp](https://github.com/rasgadocarlos2-jpg/tupuca-mcp)** | MCP scaffold para a super-app de delivery angolana. 21 tools: descoberta, carrinho, encomendas, agendamento | Python · MCP |
 
 ### 📊 Dados e open source
