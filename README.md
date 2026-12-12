@@ -18,7 +18,7 @@
 
 Estudante de Engenharia Informática no ISLA Porto. Backend com **Python**, **TypeScript** e **React Native**. Interessado em acessibilidade digital, agentes de IA em produção e em trazer ferramentas modernas (MCP, LLMs) para o mercado da CPLP, que normalmente fica fora destas conversas.
 
-Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Três MCP servers em produção com dados reais. Um blog técnico em construção.
+Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Quatro MCP servers open-source, incluindo um gateway com posicionamento global. Um blog técnico em construção.
 
 ### 🚀 Produtos em produção
 
@@ -27,10 +27,11 @@ Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Três MCP serve
 | **[VROMI](https://vromi.app)** | App para candidatos à carta de condução. Treino, sessões, conquistas, Premium via RevenueCat | 85% do launch Android (teste fechado, v10 em revisão) | Expo · React Native · TypeScript · PostHog · RevenueCat |
 | **[Morada.AO](https://moradaao.com)** | Morada digital para Angola via Plus Codes. Resolve o problema dos endereços informais em Luanda e no resto do país | 80% do launch Android (teste fechado submetido, 12 guias no blog, parceiros em pipeline) | Expo · React Native · Next.js · SEO |
 
-### 🤖 MCP servers em produção
+### 🤖 MCP servers
 
 | Servidor | O que é | Stack |
 |---|---|---|
+| **[mcp-gateway](https://github.com/rasgadocarlos2-jpg/mcp-gateway)** | Gateway que corre vários MCP servers atrás de uma única ligação. Meta-tools `search_tools` e `execute_tool` para agentes descobrirem e invocarem tools sem rebentar o contexto. v0.2: Bearer auth, resilience por servidor, audit SQLite. 90 testes, 84% coverage | Python · FastMCP · SQLite |
 | **[bna-mcp](https://github.com/rasgadocarlos2-jpg/bna-mcp)** | MCP server para o Banco Nacional de Angola. Taxas de câmbio oficiais, spread kinguila/oficial, cotações históricas. 14 testes unitários | Python · FastMCP · httpx |
 | **[angomart-mcp](https://github.com/rasgadocarlos2-jpg/angomart-mcp)** | MCP server para uma cadeia de supermercados angolana. 17 tools, 415 produtos indexados, planeador mensal, budget tracker | Python · SQLite · Playwright |
 | **[tupuca-mcp](https://github.com/rasgadocarlos2-jpg/tupuca-mcp)** | MCP scaffold para a super-app de delivery angolana. 21 tools: descoberta, carrinho, encomendas, agendamento | Python · MCP |
@@ -59,7 +60,8 @@ DevOps       · Git, GitHub Actions, Docker
 - Lançar VROMI em produção Play Store (Dez 2026 / Jan 2027)
 - Lançar Morada.AO em produção Play Store (Jan 2027)
 - Publicar versão iOS do VROMI (Q1 2027)
-- Chegar a 5 MCP servers em produção, pelo menos um com posicionamento global
+- Publicar mcp-gateway no PyPI e no MCP Registry oficial (v0.2 pronta, bloqueada em billing GitHub Actions)
+- Chegar a 5 MCP servers em produção
 - Terminar a licenciatura em Engenharia Informática (ISLA Porto)
 - Role Senior Backend / Founding Engineer numa empresa remote-first europeia
 
