@@ -18,7 +18,7 @@
 
 Estudante de Engenharia Informática no ISLA Porto. Backend com **Python**, **TypeScript** e **React Native**. Interessado em acessibilidade digital, agentes de IA em produção e em trazer ferramentas modernas (MCP, LLMs) para o mercado da CPLP, que normalmente fica fora destas conversas.
 
-Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Quatro MCP servers open-source, incluindo um gateway com posicionamento global. Um blog técnico em construção.
+Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Cinco MCP servers open-source, incluindo um gateway com posicionamento global e um Copiloto Financeiro para o maior banco de Angola. Um blog técnico em construção.
 
 ### 🚀 Produtos em produção
 
@@ -32,6 +32,7 @@ Dois produtos a caminho do launch Android (Dez 2026 / Jan 2027). Quatro MCP serv
 | Servidor | O que é | Stack |
 |---|---|---|
 | **[mcp-gateway](https://github.com/rasgadocarlos2-jpg/mcp-gateway)** | Gateway que corre vários MCP servers atrás de uma única ligação. Meta-tools `search_tools` e `execute_tool` para agentes descobrirem e invocarem tools sem rebentar o contexto. v0.2: Bearer auth, resilience por servidor, audit SQLite. 90 testes, 84% coverage | Python · FastMCP · SQLite |
+| **[bfa-mcp](https://github.com/rasgadocarlos2-jpg/bfa-mcp)** | Motor MCP & Copiloto Financeiro para o Banco de Fomento Angola (maior banco por lucro em 2024). Modelo open-core: núcleo MIT com 34 tools (crédito, DP, títulos, câmbio, preçário v71, rede), perfil `copilot` com 18 tools de aconselhamento para pilotos institucionais, preçário externalizado em JSON versionado. 94 testes | Python · FastMCP · Pydantic · SQLite |
 | **[bna-mcp](https://github.com/rasgadocarlos2-jpg/bna-mcp)** | MCP server para o Banco Nacional de Angola. Taxas de câmbio oficiais, spread kinguila/oficial, cotações históricas. 14 testes unitários | Python · FastMCP · httpx |
 | **[angomart-mcp](https://github.com/rasgadocarlos2-jpg/angomart-mcp)** | MCP server para uma cadeia de supermercados angolana. 17 tools, 415 produtos indexados, planeador mensal, budget tracker | Python · SQLite · Playwright |
 | **[tupuca-mcp](https://github.com/rasgadocarlos2-jpg/tupuca-mcp)** | MCP scaffold para a super-app de delivery angolana. 21 tools: descoberta, carrinho, encomendas, agendamento | Python · MCP |
@@ -61,7 +62,8 @@ DevOps       · Git, GitHub Actions, Docker
 - Lançar Morada.AO em produção Play Store (Jan 2027)
 - Publicar versão iOS do VROMI (Q1 2027)
 - Publicar mcp-gateway no PyPI e no MCP Registry oficial (v0.2 pronta, bloqueada em billing GitHub Actions)
-- Chegar a 5 MCP servers em produção
+- Fechar o primeiro piloto institucional do bfa-mcp (Copiloto Financeiro BFA)
+- Chegar a 6 MCP servers em produção
 - Terminar a licenciatura em Engenharia Informática (ISLA Porto)
 - Role Senior Backend / Founding Engineer numa empresa remote-first europeia
 
