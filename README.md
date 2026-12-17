@@ -2,10 +2,12 @@
 
 <p align="center">
   Backend engineer e fundador técnico. Construo produtos reais para mercados que a maior parte da indústria ignora.<br>
-  <strong>Primeiro gajo a fazer MCP servers para Angola.</strong>
+  <strong>Primeiro gajo a fazer MCP servers para Angola.</strong><br>
+  Tudo o que lanço vive debaixo de uma coisa só: <strong>PlutoLab</strong> — estúdio de software e apps para o mercado lusófono.
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/company/plutolab-studio/"><img src="https://img.shields.io/badge/PlutoLab-studio-FF7A00?style=flat-square" alt="PlutoLab"/></a>
   <a href="https://vromi.app/"><img src="https://img.shields.io/badge/VROMI-vromi.app-black?style=flat-square" alt="VROMI"/></a>
   <a href="https://moradaao.com/"><img src="https://img.shields.io/badge/Morada.AO-moradaao.com-2ea44f?style=flat-square" alt="Morada.AO"/></a>
   <a href="https://www.linkedin.com/in/carlos-rasgado-a97428389/"><img src="https://img.shields.io/badge/LinkedIn-Carlos%20Rasgado-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
